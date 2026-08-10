@@ -1,0 +1,15 @@
+=== TASK 6: NORTH-STAR METRIC & INPUT DRIVERS (BY WEEK) ===
+
+ week_number  weekly_active_converting_users  total_sessions  search_rate_pct  search_to_checkout_pct  checkout_to_payment_pct  gross_revenue_usd
+           1                             151            1000             68.3                   43.63                    62.42           11318.14
+           2                             163            1000             67.8                   47.79                    64.81           12017.90
+           3                             166            1000             70.5                   44.11                    65.59           11857.96
+           4                             153            1000             69.7                   41.32                    65.97           11458.10
+
+=== GUARDRAIL METRICS MONITORING ===
+
+ week_number  overall_error_rate_pct  avg_checkout_latency_ms guardrail_status
+           1                    0.51                   622.40          HEALTHY
+           2                    0.41                   645.51          HEALTHY
+           3                    0.45                   648.92          HEALTHY
+           4                    0.51                   669.50          HEALTHY
